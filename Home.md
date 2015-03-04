@@ -1,11 +1,16 @@
-In this day and age, 99% of the students are dependent on their smartphones and portable devices for information ranging from directions to places which they can visit. Yet, our results are published in hard copy form which is of major inconvenience and also doesn't respect the privacy of students. Therefore, our team has decided to build an application for smartphone, which can be used by students to view their results instantaneously.  
-//By ram   
-The app which we going to develop has numerous scope as accordance to our university scheme 
-Because our university provide our results now in PDF form and this cause the inconvenient to student to download and see his\her results and major demerit part of this system is that along with your result you can see the whole class result and is not a good way to represent the result and this kind of technology also required a specific device and application to read the PDF forum.
- So by realizing this problem and get ride from this problem we are going to develop an app which provide  result and many other information in more convenient way in less time without downloading and it also need not required other application help and provide a result in a effective ways ,our application is based on android phone OS so it is very easy   for student to see their result and it also maintain the privacy of student  record ,student can see their result simply by inserting their Roll.no and DOB.in proper mark sheet in  form. 
-
-//By Sonali   
-The objective of developing the application is to reduce the paper work and safe of time in students result management.  There by increasing the efficiency and decreasing the work load. The project provides the information about student examination result record. The application, thus, provide the flexibility of generating the required result records on the screen as and when required.
-The application also provides some peripheral objectives to students and examination department.  The students can check their result anytime and from anywhere. The result will only be displayed to an authentic person as to keep the student’s privacy. Examination Department can track student’s record when required. The records can also be used by the Placement Cell at the time of on-campus recruitment.
-The project requires total period of three months to be completed. Time period provided for Project Planning including requirement analysis will be 15 days. The Project Designing and Development will be given 2 months. The rest of 15 days will be kept for Project Testing.
-The project will give an android application for maintaining the record of student’s result as outcome.
+Overview
+Background:
+In this day and age, 99% of the students are dependent on their smartphones and portable devices for information ranging from directions to places which they can visit. Yet, our results are published in hard copy form which is of major inconvenience and also doesn't respect the privacy of students. Therefore, our team has decided to build an application for smartphone, which can be used by students to view their results instantaneously.
+Objective:
+To develop an application which would accept students roll number and show his/her results.
+Peripheral objective: 
+•	To develop a database which would contain the all the results of exams in tabular form for retrieval.
+•	To link the aforementioned database to the mobile app interface.
+Supporting Objective
+•	To provide student privacy regarding his/her result.
+•	To provide a readymade database to professors and administrators (e.g. the placement cell)
+•	To reduce long queues in front of exam office and wastage of paper.
+Broader scope
+The app which we are going to develop has numerous scope for our university. Currently our university provides our results in PDF format and this causes major inconvenience to the student. Another drawback of this method is that a student’s right to privacy is violated as anyone can see his/her result. So we have realized this problem and are building this application to rectify it. Our app just requires an internet connection and there is no need to download files worth 9 MB. It will save time and paper and respect a student’s right to privacy. Initially, our application will be based for the android OS and we will later expand it to include iOS devices too. A student will be able to check his/her result just by inputting his/her admission number.   
+Time: 
+The project requires total period of three months to be completed. Time period provided for Project Planning including requirement analysis will be 15 days. The Project Designing and Development will be given 2 months. The rest of 15 days will be kept for Project Testing. The project will give an android application for maintaining the record of student’s result as outcome.
